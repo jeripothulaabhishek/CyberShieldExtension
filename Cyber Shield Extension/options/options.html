@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberShield - Settings</title>
+  <link rel="stylesheet" href="options.css">
+  <script src="options.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="../icons/icon48.png" alt="CyberShield Logo" class="logo">
+      <h1>CyberShield Settings</h1>
+    </header>
+
+    <section class="settings-section">
+      <h2>Protection Settings</h2>
+
+      <div class="setting-item">
+        <label class="switch">
+          <input type="checkbox" id="enable-notifications">
+          <span class="slider"></span>
+        </label>
+        <label for="enable-notifications" class="setting-label">Enable Notifications</label>
+      </div>
+
+      <div class="setting-item">
+        <label class="switch">
+          <input type="checkbox" id="enable-sound">
+          <span class="slider"></span>
+        </label>
+        <label for="enable-sound" class="setting-label">Enable Alert Sound</label>
+      </div>
+    </section>
+
+    <section class="settings-section">
+      <h2>Appearance</h2>
+
+      <div class="setting-item">
+        <label class="switch">
+          <input type="checkbox" id="dark-mode">
+          <span class="slider"></span>
+        </label>
+        <label for="dark-mode" class="setting-label">Dark Mode</label>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="reset-btn" class="btn reset-btn">Reset to Defaults</button>
+      <div class="version">Version 2.0.0</div>
+    </footer>
+  </div>
+</body>
+</html>

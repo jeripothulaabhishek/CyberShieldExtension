@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CyberShield</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 10px; }
+    h1 { font-size: 16px; margin-bottom: 10px; }
+    label { display: block; margin-top: 8px; }
+    .dark { background-color: #121212; color: white; }
+  </style>
+</head>
+<body>
+  <h1>CyberShield is Active</h1>
+  <p>You're being protected from phishing sites.</p>
+
+  <label><input type="checkbox" id="enable-notifications"> Enable Notifications</label>
+  <label><input type="checkbox" id="enable-sound"> Enable Sound Alerts</label>
+  <label><input type="checkbox" id="enable-local-check"> Use Local URL Check</label>
+  <label><input type="checkbox" id="dark-mode"> Dark Mode</label>
+
+  <button id="reset-settings" style="margin-top: 10px;">Reset Settings</button>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
